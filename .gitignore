@@ -1,0 +1,15 @@
+# Build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Runtime logs (folder is kept via .gitkeep)
+logs/*
+!logs/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+teamId,baseArea,members,categories,skills,equipment,status,maxIncidents
+T001,Colombo,Nimal Perera:Team Leader|Kasun Silva:Climber,BIRD,BIRD_HANDLING|HEIGHT_RESCUE,Climbing equipment|Animal carrier|Net,AVAILABLE,2
+T002,Colombo,Sajini Fernando:Vet|Ruwan Jayasinghe:Handler,MAMMAL|REPTILE,MAMMAL_HANDLING|REPTILE_HANDLING,Animal carrier|Snake tongs|Catch pole,AVAILABLE,3
+T003,Kandy,Dilani Rajapaksa:Team Leader|Chamara Bandara:Handler,BIRD|MAMMAL,BIRD_HANDLING|MAMMAL_HANDLING,Animal carrier|Net,AVAILABLE,2
+T004,Galle,Priya Wickramasinghe:Team Leader|Asela Gunawardena:Diver,BIRD|MAMMAL|REPTILE,BIRD_HANDLING|MAMMAL_HANDLING|REPTILE_HANDLING|WATER_RESCUE,Animal carrier|Boat|Net,AVAILABLE,2
+T005,Colombo,Tharindu Samarasinghe:Handler,REPTILE,REPTILE_HANDLING,Snake tongs|Animal carrier,UNAVAILABLE,1
+T006,Negombo,Lakmal Herath:Team Leader|Nadeesha Kumari:Climber,MAMMAL|BIRD,MAMMAL_HANDLING|BIRD_HANDLING|HEIGHT_RESCUE,Climbing equipment|Animal carrier|Catch pole,AVAILABLE,1

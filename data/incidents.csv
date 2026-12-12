@@ -1,0 +1,10 @@
+incidentId,animalType,species,condition,address,area,environment,animalCount,immediateDanger,specialRequirements,reporterName,reporterPhone,reporterEmail,reportedAt,priorityScore,priorityLevel,status,assignedTeamId
+INC-0001,BIRD,Crow,INJURED,"Galle Road, Bambalapitiya",Colombo,ROAD,1,YES,Animal carrier,Amal Perera,0771234567,,2026-11-20T08:15,85,CRITICAL,PENDING_ASSIGNMENT,
+INC-0002,MAMMAL,Toque macaque,TRAPPED,Roof of Lake House building,Colombo,ROOFTOP,2,NO,Climbing equipment|Animal carrier,Dilini Silva,0712345678,dilini@example.com,2026-11-20T09:00,51,MEDIUM,PENDING_ASSIGNMENT,
+INC-0003,REPTILE,Python,DISPLACED,Garden near Peradeniya Road,Kandy,RESIDENTIAL,1,YES,Snake tongs,Kamal Jayawardena,0723456789,,2026-11-20T09:30,53,MEDIUM,PENDING_ASSIGNMENT,
+INC-0004,BIRD,Pelican,TRAPPED,Beira Lake shore,Colombo,WATER,3,NO,Net,Nuwan Rathnayake,0754567890,,2026-11-20T10:05,54,MEDIUM,PENDING_ASSIGNMENT,
+INC-0005,MAMMAL,Stray puppies,ABANDONED,Viharamahadevi Park,Colombo,PARK,4,NO,Animal carrier,Shanika de Zoysa,0765678901,shanika@example.com,2026-11-20T10:40,40,MEDIUM,PENDING_ASSIGNMENT,
+INC-0006,MAMMAL,Palm civet,INJURED,Fort area back lane,Galle,RESIDENTIAL,1,NO,Animal carrier,Roshan Fernando,0776789012,,2026-11-19T15:20,43,MEDIUM,COMPLETED,T004
+INC-0007,BIRD,Barn owl,DISPLACED,Temple of the Tooth grounds,Kandy,PARK,1,NO,,Menaka Gunasekara,0787890123,,2026-11-18T07:45,20,LOW,COMPLETED,T003
+INC-0008,REPTILE,Water monitor,TRAPPED,Negombo lagoon bank,Negombo,WATER,1,YES,Catch pole,Isuru Madushanka,0718901234,,2026-11-20T11:10,74,HIGH,PENDING_ASSIGNMENT,
+INC-0009,REPTILE,Python,ABANDONED,Anderson Flats,Colombo,ROAD,1,YES,,kaviyan,0774000462,,2026-12-11T19:09:32,70,HIGH,PENDING_ASSIGNMENT,
